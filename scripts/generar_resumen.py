@@ -15,7 +15,7 @@ mostrando el último dato bueno y lo oculta sola pasadas 48 h.
 
 Solo usa la librería estándar de Python. Variables de entorno:
   GEMINI_API_KEY  (obligatoria, secreto del repositorio)
-  GEMINI_MODEL    (opcional; si no está, elige un modelo "flash" disponible)
+  GEMINI_MODEL    (opcional; se prueba primero, y si falla se prueban otros)
   DIGEST_PATH     (opcional; por defecto digest.json)
 """
 
@@ -146,21 +146,26 @@ def collect_candidates():
     return fresh[:MAX_CANDIDATES]
 
 
-def pick_model(key):
-    forced = os.environ.get("GEMINI_MODEL", "").strip()
-    if forced:
-        return forced.removeprefix("models/")
+def candidate_models(key):
+    """Modelos a probar, en orden. Algunos no tienen cuota gratis (límite 0),
+    así que si uno responde 429 o 404 se prueba el siguiente."""
+    forced = os.environ.get("GEMINI_MODEL", "").strip().removeprefix("models/")
     data = json.loads(http_get(f"{API}/models?pageSize=200&key={urllib.parse.quote(key)}"))
     names = [m["name"].removeprefix("models/") for m in data.get("models", [])
              if "generateContent" in m.get("supportedGenerationMethods", [])]
-    flash = [n for n in names if "flash" in n and "lite" not in n
-             and "preview" not in n and "exp" not in n and "image" not in n
-             and "tts" not in n and "live" not in n]
-    if not flash:
-        flash = [n for n in names if "flash" in n] or names
-    if not flash:
-        raise RuntimeError("No hay modelos de Gemini disponibles para esta clave")
-    return sorted(flash)[-1]
+    bad = ("image", "tts", "live", "audio", "embedding", "robotics", "computer")
+    names = [n for n in names if not any(b in n for b in bad)]
+
+    def rank(n):
+        return ("flash" not in n, "preview" in n or "exp" in n,
+                "lite" in n, n)
+    ordered = sorted(names, key=rank)
+    # El modelo del ejemplo de AI Studio de Carlos va primero si existe.
+    if not forced and "gemini-4-hydrogen" in names:
+        forced = "gemini-4-hydrogen"
+    if forced:
+        ordered = [forced] + [n for n in ordered if n != forced]
+    return ordered[:12]
 
 
 PROMPT = """Eres editor de ReinaPepiada.com, un terminal financiero de Venezuela.
@@ -256,12 +261,18 @@ def main():
         log("Muy pocos titulares; no se actualiza digest.json")
         return 1
 
-    model = pick_model(key)
-    log(f"Modelo: {model}")
-    try:
-        answer = ask_gemini(key, model, candidates)
-    except urllib.error.HTTPError as e:
-        log(f"Error de Gemini {e.code}: {e.read()[:500]!r}")
+    answer = None
+    for model in candidate_models(key):
+        try:
+            answer = ask_gemini(key, model, candidates)
+            log(f"Modelo: {model}")
+            break
+        except urllib.error.HTTPError as e:
+            log(f"{model}: error {e.code} ({e.read()[:200]!r}); pruebo otro")
+        except (KeyError, IndexError, ValueError) as e:
+            log(f"{model}: respuesta no válida ({e}); pruebo otro")
+    if answer is None:
+        log("Ningún modelo de Gemini respondió; no se actualiza digest.json")
         return 1
     digest = build_digest(candidates, answer)
     if len(digest["items"]) < 3:
