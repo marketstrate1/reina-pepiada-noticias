@@ -1,0 +1,44 @@
+name: Resumen del día
+
+on:
+  schedule:
+    # 06:30 y 16:30 en Caracas (UTC-4). GitHub puede retrasarlo un rato.
+    - cron: "30 10 * * *"
+    - cron: "30 20 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resumen-diario
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar digest.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python scripts/generar_resumen.py
+
+      - name: Guardar si cambió
+        run: |
+          if git diff --quiet -- digest.json && git ls-files --error-unmatch digest.json >/dev/null 2>&1; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add digest.json
+          git commit -m "Resumen del día $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
