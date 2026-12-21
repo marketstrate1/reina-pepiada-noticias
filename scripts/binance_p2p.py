@@ -76,7 +76,6 @@ def fetch_ads(trade_type):
 def summarize(prices):
     return {
         "median": round(statistics.median(prices), 2),
-        "best": round(prices[0], 2),
         "min": round(min(prices), 2),
         "max": round(max(prices), 2),
         "ads": len(prices),
