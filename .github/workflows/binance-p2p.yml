@@ -1,20 +1,27 @@
 name: Dólar Binance P2P
 
+# GitHub omite muchas ejecuciones programadas en repos con poca actividad.
+# Por eso cada ejecución se queda ~5 h 30 min actualizando cada 15 min
+# y al terminar se relanza a sí misma. El cron solo sirve de respaldo.
+# En repos públicos los minutos de Actions son gratis.
+
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"   # cada 15 min (GitHub omite a veces ejecuciones programadas)
+    - cron: "7,37 * * * *"   # respaldo: si no hay un bucle activo, arranca uno
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: repo-write
+  group: binance-p2p
   cancel-in-progress: false
 
 jobs:
   p2p:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -22,21 +29,36 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Leer Binance P2P
-        run: python scripts/binance_p2p.py
-
-      - name: Guardar binance.json
+      - name: Actualizar cada 15 min durante ~5 h 30 min
         run: |
-          if git diff --quiet -- binance.json && git ls-files --error-unmatch binance.json >/dev/null 2>&1; then
-            echo "Sin cambios"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add binance.json
-          git commit -m "Binance P2P $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            sleep 5
+          END=$(( $(date +%s) + 330*60 ))
+          while :; do
+            START=$(date +%s)
+            git pull --rebase -q origin main || true
+            if python scripts/binance_p2p.py; then
+              if ! git diff --quiet -- binance.json || ! git ls-files --error-unmatch binance.json >/dev/null 2>&1; then
+                git add binance.json
+                git commit -q -m "Binance P2P $(date -u +%Y-%m-%dT%H:%MZ)"
+                for i in 1 2 3; do
+                  git pull --rebase -q origin main && git push -q && break
+                  sleep 5
+                done
+              else
+                echo "Sin cambios"
+              fi
+            else
+              echo "Fallo al leer Binance; se reintenta en la siguiente vuelta"
+              git checkout -- binance.json 2>/dev/null || true
+            fi
+            NEXT=$(( START + 15*60 ))
+            [ "$NEXT" -ge "$END" ] && break
+            sleep $(( NEXT - $(date +%s) > 0 ? NEXT - $(date +%s) : 1 ))
           done
-          exit 1
+
+      - name: Relanzar el bucle
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run binance-p2p.yml --ref main -R "$GITHUB_REPOSITORY"
