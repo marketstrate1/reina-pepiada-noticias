@@ -2,7 +2,7 @@ name: Dólar Binance P2P
 
 on:
   schedule:
-    - cron: "7 * * * *"   # cada hora, minuto 7 (UTC)
+    - cron: "7,22,37,52 * * * *"   # cada 15 min (GitHub omite a veces ejecuciones programadas)
   workflow_dispatch:
 
 permissions:
