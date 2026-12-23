@@ -1,12 +1,57 @@
 {
-  "updated": "2026-12-22T17:39:33+00:00",
+  "updated": "2026-12-23T00:39:21+00:00",
   "items": [
+    {
+      "id": "4560f027ba3a",
+      "date": "2026-12-22",
+      "topic": "dolar",
+      "headline": "El Banco Central fija la tasa oficial en 948,96 bolívares por dólar",
+      "summary": "El BCV estableció la cotización del dólar en 948,9664 Bs/USD para el 23 de diciembre de 2026, lo que representa una ligera variación de 0,053%.",
+      "source": "Finanzas Digital",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12OExFN3dueS1nbGJCV3ltRGljQ1hfSTM4eGF1SnF5aE1hT1lDeE9rUWtsdlppbll5c0JGcEszSndtSFc5RWYtNDEyRmhsWllTTHFJNlkzWXF6WHBjand3VlFFa25PcVFiTFpLOWVnMVRiV0k?oc=5"
+    },
+    {
+      "id": "84aee5e51921",
+      "date": "2026-12-22",
+      "topic": "dolar",
+      "headline": "Dólar en Binance alcanza los 1.085,7 bolívares con una brecha de 14,47%",
+      "summary": "La cotización del dólar en la plataforma Binance se ubicó en 1.085,7 bolívares, registrando una diferencia del 14,47% respecto al tipo de cambio oficial.",
+      "source": "Criptotendencias",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEZjUUx1MGwweTYwaWxCaTN0TndXWU9IdkdTNW9LcUIwVzdvdjh5SUxGTU91YlVQXzlTS2lyM2Z4cWNwcnJoTWtHQXRWUFFJbDBuNzc4QVBpN0RDTDBIWVg2UGNSMnpNUUJMaVdIRTNrblZ3eW51d2dkRDlFR1pqZWh5WC1heWF1RzNyM2VfMTBlVnJTekE?oc=5"
+    },
+    {
+      "id": "e85eef2f864a",
+      "date": "2026-12-22",
+      "topic": "economia",
+      "headline": "BCV proyecta reducir el encaje legal para impulsar el crédito bancario",
+      "summary": "El Banco Central de Venezuela contempla recortar de forma gradual el encaje legal con el objetivo de reactivar el financiamiento en la banca.",
+      "source": "Analitica.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVQzWVotWmk1MVVSVWxxMWNwSEZkUEdrNkhKakZSSUY2bTRuZC1LZ1JfcXY0TVJ0TEFWbXBOUWRESFdqenViS0dEbjBnc2xrRmNnOWpYWDF6WmlDX3VMbDd4WW55RWF0LWFLSkRKWVNqS3BXdG56UVlkclhsOU5id2xQMTdBRVBPNGhRS2V6bUVhSXBjamxJb2JBYkhhNDdGczZMSHNZUGpNNjZ2UGVudVBnbHR6Z2M?oc=5"
+    },
+    {
+      "id": "56a81c394308",
+      "date": "2026-12-22",
+      "topic": "economia",
+      "headline": "Economía pierde reservas y desacelera su crecimiento frente a 2025",
+      "summary": "A pesar de que los ingresos petroleros se duplicaron, la economía venezolana redujo sus reservas y creció a un menor ritmo que el año anterior.",
+      "source": "Descifrado",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVVLOGNpVk9kaWNHN3NzTlN3UXdBemE2S0NHX1pmd29laHFjX2daUHlKOUpWQTFCV3NUNzdtQTlPU0VOWlp0VUx5alpSZEE1TWV1aVc0U2RPSXVKcnd2ekJJUHFISklaOHZfVTcyVXpTMWRaWm9NSHZjYndYVDdZQ2MyY0RkdTFmbmdGdDVzQVI4MkNuV1VVUG83Um1aZW9FOUNOYzNWZVEzTlZHbjl0N0l3RU4zWVk2Ti00WlN5NXhxSW5oM2Y5RDRVSzIwcXh4b2pfaDYzcnUyTWc?oc=5"
+    },
+    {
+      "id": "7c0f084e0bab",
+      "date": "2026-12-22",
+      "topic": "petroleo",
+      "headline": "Shell obtiene licencia de gas y Eneva acuerda cooperación con Pdvsa",
+      "summary": "La empresa Shell recibió una nueva licencia de gas, mientras que la brasilera Eneva firmó instrumentos de cooperación energética con Pdvsa.",
+      "source": "Finanzas Digital",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmZjZXRXY0dDRTFaVWhnRTVlcHV5NkdNUE8xUGNJb1VhU0pJRVh2S2VtdWpaMUpwQ0kzYXFKSDBhM3l3MmFtWjZzLXM4cFFYbUxmRGRBQUxfNUU0dkJLZXBIcnZSUTBGRjhsdXNQM2tiLXBIV0k1NFZ3NE44R1J4b19LR0YyVVl4Mmc?oc=5"
+    },
     {
       "id": "7e34325310fe",
       "date": "2026-12-22",
       "topic": "petroleo",
-      "headline": "SLB y Shell inician proyecto petrolero de tres años en Monagas",
-      "summary": "SLB inició un programa petrolero de tres años junto a Shell en el estado Monagas.",
+      "headline": "SLB arranca proyecto petrolero de tres años junto a Shell en Monagas",
+      "summary": "La compañía de servicios SLB dio inicio a un programa petrolero con duración de tres años en el estado Monagas en conjunto con Shell.",
       "source": "Finanzas Digital",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWVrSHdSQ1JlX1Ftd0xJYm1xSkpZUDJ2eEh6X3RaNXdmaGQ3eVIyYkdfbU5oZVI1REVLazhhVWJXRlJ0cEpIYUtWeThTRE1penBhaE4wVEFpWkNteVJLLXZaRnJwM0wtQ0R2SXVZcWg4SzJscWdiQnk1emxXSW92R3dSc25BUG1ZbFE0a0duWXFtT2E4TVlkN1dTZFQ?oc=5"
     },
@@ -14,64 +59,10 @@
       "id": "23c3b26a299c",
       "date": "2026-12-22",
       "topic": "petroleo",
-      "headline": "Producción petrolera oficial supera en 140 mil barriles los datos de la AIE",
-      "summary": "Las cifras oficiales de producción petrolera superan en 140.000 barriles las estimaciones calculadas por la AIE.",
+      "headline": "Producción oficial supera en 140.000 barriles las estimaciones de la AIE",
+      "summary": "Las cifras sobre producción petrolera reportadas por el Gobierno exceden en 140.000 barriles el cálculo realizado por la Agencia Internacional de Energía.",
       "source": "El Informador Venezuela",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQzBpcnk0OENrMmJBclhvXzdMTHdFZnMxZktjTEpxb3V4SmY0N1QybUh6U25sOWlSNDVxOHJGcU1JYXo2RXI0bGJUaklOUjVfWV84OUJFWXdBbjdIbHNoQTRaWkNvOUp3SHFvOV9UdHFjWkN4WjM2ZVZIREcyOTB5VGRYU3ItTkFrNUtBdjJ0eWJIQlIyaElwMmM3eHBWcGRXOEcyeDdKZ19iSkFCRFB4bWFqNnZ6MllIbzJJQXZwUUZqaEdRUlB3R0NQWW1UbnBFR0FxRld3?oc=5"
-    },
-    {
-      "id": "13259db96899",
-      "date": "2026-12-22",
-      "topic": "dolar",
-      "headline": "Tasa oficial del BCV alcanza los 948,46 bolívares por dólar",
-      "summary": "El Banco Central de Venezuela fijó el tipo de cambio oficial en 948,4638 Bs/USD para el 22 de diciembre de 2026, registrando una variación del +0,112%.",
-      "source": "El Diario de Guayana",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2JNUmtvX3Y4OXZXNHVueTY4MTNoZzBfLV93Ni1lNVBfZWY2QkpXeE9kWTAzQVgzT3FXY01xd3BURWVYaWstOHFEZm9tWkRoM3lXazUwN0RFUG5pemV5SWhqMHI2SjV0OGZlM25nNWMyRVVPcnoyRXUtQ0hGeG1TemQzejZyX01qM1JUbGczWDc4N0hvRmFjaG5xUnk?oc=5"
-    },
-    {
-      "id": "84aee5e51921",
-      "date": "2026-12-22",
-      "topic": "dolar",
-      "headline": "Dólar Binance cotiza en 1.085,7 bolívares con una brecha de 14,47%",
-      "summary": "La cotización del dólar en la plataforma Binance se ubica en 1.085,7 bolívares, marcando una brecha de 14,47% respecto al dólar oficial.",
-      "source": "Criptotendencias",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEZjUUx1MGwweTYwaWxCaTN0TndXWU9IdkdTNW9LcUIwVzdvdjh5SUxGTU91YlVQXzlTS2lyM2Z4cWNwcnJoTWtHQXRWUFFJbDBuNzc4QVBpN0RDTDBIWVg2UGNSMnpNUUJMaVdIRTNrblZ3eW51d2dkRDlFR1pqZWh5WC1heWF1RzNyM2VfMTBlVnJTekE?oc=5"
-    },
-    {
-      "id": "ad254f9e7ad3",
-      "date": "2026-12-22",
-      "topic": "petroleo",
-      "headline": "Acuerdo con Nabep otorga control del petróleo venezolano a Trump, según NYT",
-      "summary": "Según The New York Times, el acuerdo pactado con Nabep le otorga a Donald Trump el control del petróleo venezolano que buscaba desde hace décadas.",
-      "source": "Economía Digital",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3FMVjJlTzZDb2RFM29laWpLVzRST19qSno3ekZCV2ZBRDd3Tnl4M3hqaWhLMERzRmlSLWpGblVqaGZoeFlOM1VaTHRiRF9kVzlVM202NEppVTd4UEprWW9RekR1c0xaMnd6ejl0dnA5cUNaNGxPVDgtam5lNV9CTDNMeXpEMHYtaHNFMnM2d3hpYnY1OTFOeEVBbjN4S3V0a0ZPZVVCanJjWDZ2UXFPVHRTS1JUck5ndWRVMFcxTFRab3RXNTN3Q0JxTk9udGlw0gHWAUFVX3lxTE5WcGpmdFE4cklFV1pHQTJMZ0FUVVJIYmtXUmZZQ3RjSVdWLWdRak44VF9kZFRWNGlLcVY2aTB2OFVSMks3RC1UNDRpOGl2RHRZbmdQOENGTVF6aEptRm9iaTd0Y0kxS05nSWEwQTZoWjRiMWtKcGxuUzkxUUFxOG5iemRGZENPWnItZjNjcWl6WjZocjZtT3RqNVg2NTRFN21kMGpMa18wYXJLekg1cTZhNC1FLXZXTG8yOHZvaHZicE1QUUs2MzVVeTNjWDdQOVdNamNpU1E?oc=5"
-    },
-    {
-      "id": "f026f4716907",
-      "date": "2026-12-21",
-      "topic": "petroleo",
-      "headline": "ExxonMobil negocia su posible regreso al sector petrolero venezolano",
-      "summary": "ExxonMobil sostiene conversaciones sobre su retorno a Venezuela con el laudo arbitral de 2007 y la disputa rusa como contexto de negociación.",
-      "source": "El Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWZsUWZoR3FxX1UzOGFwTEIwcHZNdEJGOE9yRFR0ZjhheFoyT25nei1IRXFOQ0I0Qjc4LU1oRW1RWkdtWEpkOHFLeVd5dElsZVJWdExzbTV4VUwydHFMRjZxVkduUjBpNXNFZWh1TVhjOUEyOTBIREhKT012UHg1WkRmZlVQbXEtQi1ndTVfaWRUVV9VR1Eza1lyZ2FmVS1EdHZWVzdKUURsemRpN05WVU9qaGxhTjlFYWQ2OHZwQjRQQ0l0MHk2cmpJLXlZNjFJ?oc=5"
-    },
-    {
-      "id": "1a3b37038369",
-      "date": "2026-12-21",
-      "topic": "petroleo",
-      "headline": "Venezuela deberá reparar su infraestructura para incrementar la producción en 2027",
-      "summary": "Para lograr aumentar la producción petrolera en 2027, el país requerirá reparar sus instalaciones e infraestructura energética.",
-      "source": "El Nacional",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUXZjYlVPaUdpclNlVkg1VV9VbWlFUEdLbThGcFNtRUQySHROZFB0ZWszT3hjQmVhMHpLRWpkOEE5ckg1cXA3MlRWVEc4clR3dklaYU9QTDNPLWZpbW9SWEVoSTZQLUZ2Y1lhMjhCWTdqLVRZb3o3UWlFa2FiVWF1X25qd1FnVDNnTjdLOTFkM2d3LU9ON1ZodEpVQWVaN3gxR0E?oc=5"
-    },
-    {
-      "id": "a18ec8f84311",
-      "date": "2026-12-21",
-      "topic": "otros",
-      "headline": "Derrame de crudo obliga al desalojo de tres playas en Puerto Cabello",
-      "summary": "Un evento de derrame petrolero en Puerto Cabello forzó la evacuación y desalojo de tres playas de la zona.",
-      "source": "El Periodiquito",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUE0T1BnUW5KR0diempCamF6Q09LS1V4dl93TjJpUFRFNjNxSzZJMlcxNVFnaEU0ckMySnJKTEZhZmpibEZuT2xyZms0Z0l0V19FZ3ZQQ3Ata1hndnJtNUFCYjlyR1ZjVHBuOG9OMG40YW9fdm1NM3ZRVE1OQ3U2MEE3Q2JGdTBMdURQdV9teWZ1aWpoT0ttbDMzOUlGT2tPN0lvVDQ0N0ZOaHVRWFE?oc=5"
     }
   ]
 }
