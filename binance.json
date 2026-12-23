@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-23T18:32:13Z",
+  "updated": "2026-12-23T18:47:14Z",
   "asset": "USDT",
   "fiat": "VES",
   "source": "Binance P2P (anuncios públicos)",
   "sourceHost": "https://p2p.binance.com",
-  "rate": 1085.14,
+  "rate": 1086.0,
   "buy": {
-    "median": 1085.14,
+    "median": 1086.0,
     "min": 1073.54,
     "max": 1139.0,
     "ads": 21
   },
   "sell": {
-    "median": 1085.5,
-    "min": 1031.91,
-    "max": 1090.0,
-    "ads": 21
+    "median": 1086.4,
+    "min": 1085.75,
+    "max": 1092.5,
+    "ads": 20
   },
-  "mid": 1085.32,
+  "mid": 1086.2,
   "method": "Mediana de los primeros 20 anuncios de cada lado"
 }
