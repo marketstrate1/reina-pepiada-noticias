@@ -1,21 +1,30 @@
 {
-  "updated": "2026-12-23T17:30:40+00:00",
+  "updated": "2026-12-24T00:37:44+00:00",
   "items": [
     {
-      "id": "503235f03686",
+      "id": "7814499f3504",
       "date": "2026-12-23",
       "topic": "dolar",
-      "headline": "El tipo de cambio oficial cierra en 948,96 bolívares por dólar",
-      "summary": "El Banco Central de Venezuela fijó la tasa oficial para el 23 de diciembre de 2026 en 948,9664 Bs/USD, lo que representa una variación de 0,053%.",
-      "source": "El Diario de Guayana",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWU11T3FTbjg4TjJwbWxRWWhDbThnTFFXOE1rNkMyTHlfVEluV080QlE2LU43WXZ4aHFlcTZpd2JYUFlmazh2M3I3Ym1aZWJ5VUtsYnpWUGVwblowNUVqOGpsWkZHLVotbktZX19EQ3ZXR2g3QkdHRFBJT3FZdndaLWVyclFTc3VnclRQTEVRendzZkZaTnZiTjNaUDY?oc=5"
+      "headline": "Tipo de cambio oficial del BCV se ubica en 949,22 Bs/USD el 28 de diciembre",
+      "summary": "El BCV fijó la tasa oficial de cambio para el 28 de diciembre de 2026 en 949,2226 bolívares por dólar, lo que representa un aumento de 0,027 %.",
+      "source": "Finanzas Digital",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMkhXc2hjaEU4OTJGRjVhbFNzYkdQSVJNclBmVTRzOGZXb2dLbHdNZzFmc05CNFFGV2FMZEd2dk5mcjNQSkRJVXlDZllCd05YVjJtakRQekhUcWcyTm8yTXpKRG9hTGxVVUFLQkdQenlPejg?oc=5"
+    },
+    {
+      "id": "9047ea3b96d2",
+      "date": "2026-12-23",
+      "topic": "dolar",
+      "headline": "Oferta de divisas del BCV alcanza 19.879,70 millones de dólares hasta el 18Dic",
+      "summary": "Hasta el 18 de diciembre, la oferta de divisas reportada por el BCV totalizó 19.879,70 millones de dólares y acumuló un incremento de casi 175 %.",
+      "source": "Banca y Negocios",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaU5feTRuWWY2WlN6N19MMHBYUW4xbGVhcDdxMmdFYm94MTFmM0VlNHdvNm9aYmhDMGRycDk5OXNrZ0JBLWVDaTlnLVNYWEhFR2FiM2ZzNEJMX0dFeDY4VXBVU3MxLUU1TUdEcHlJOXNjZFloRmdaTnlwWXd2ejFfVktrWEtVZGdJUVVmc0tTUzNsWDZ3Z2N3aTdxLVBraGdHVlppdjFBbnI5M3d6UjhmRjQ2WXhIbXpJVElWdWdWQWw4QQ?oc=5"
     },
     {
       "id": "28a589c154ae",
       "date": "2026-12-23",
       "topic": "dolar",
-      "headline": "Dólar Binance en Venezuela se ubica en 1.085,9 bolívares",
-      "summary": "La cotización del dólar en la plataforma Binance se posicionó en 1.085,9 Bs, manteniendo una brecha de 14,43% frente a la tasa oficial.",
+      "headline": "Cotización del dólar en Binance alcanza 1.085,9 Bs con brecha de 14,43 %",
+      "summary": "El dólar en Binance en Venezuela se ubicó en 1.085,9 bolívares, registrando una brecha de 14,43 %.",
       "source": "Criptotendencias",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUhjNl81YWxSbTVIY2MxTjFGejZVQXFuSDkwa25YY2EyVEwyc2QxWUxCNVdqbGx3RDRoUG43RVNfZjJOam5FRzVoUnphRmo5aE1WclpUbGU5NUpCdGg0RVIxNlpDVEpRRWJXWC1RaTJGWTdtZ21VbGdsVW54dktwMjZCa1hxM1JlYU1meVY0c3VBWDhiOFE?oc=5"
     },
@@ -23,46 +32,28 @@
       "id": "f500a8d17360",
       "date": "2026-12-23",
       "topic": "petroleo",
-      "headline": "Venezuela otorga licencia de gas a Shell y firma acuerdo con Eneva",
-      "summary": "El país concedió una licencia gasífera a la británica Shell y suscribió un contrato dentro del sector petrolero con la firma brasileña Eneva.",
+      "headline": "Venezuela otorga licencia de gas a Shell y pacta contrato petrolero con Eneva",
+      "summary": "Venezuela concedió una licencia de gas a la empresa Shell y suscribió un acuerdo petrolero con la compañía brasileña Eneva.",
       "source": "El Periódico de la Energía",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGhtN2F1QWtSMldhNENEektaUEZIaUVUbU43Y2hka3JhMnBIV2RkSHY3LTQwTzhfVjQwZlZxTWhrZ2ZDSFJidHpYQ0g5QlFrNEdaWl9iRk50dzVNSUpRS2dfRUJxMGZ5aERzUlRWYzhnTjlCSDJwd3RxZUE5MGRTUVlJQmVkWFh6ZmZFZzNnVDBqb1JKRHhTSEZJdGZnTjJCcHp3Y3FHQXpxMU5YTVhiREhwaVUtSDJreUlVUlgtMkUwcjVuX0RNcjlJSkJuSXc?oc=5"
-    },
-    {
-      "id": "1a3872bd6df9",
-      "date": "2026-12-22",
-      "topic": "dolar",
-      "headline": "Cotización oficial del euro en Venezuela alcanza 1.015,76 bolívares",
-      "summary": "De acuerdo con la información del Banco Central de Venezuela, la divisa europea se fijó en 1.015,76 bolívares, a la par de un dólar en 948,96 bolívares.",
-      "source": "AlbertoNews",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVGJkdkFiSDBqcjRNaUxKczR6Z2NxeDU1Unl4NlJrS1puM1JVX3E4dktkODNWWnVCMVN6TE4xd2FiWmJBamp6bVlnTXh2MGRuNy01YWRSSnRDUTdvYmZDUXVGVEUtU2Q2aVRJMTBNTl9WM2o3bEtWSHBZT09fUnYyMGZuM2RiSGVFZDhMN0hMTGxTNWpSR0R6aF9wc3lCbnZOLTVmUHNEMEtMMTdTbnluYnRNVHlVYzBhOFNJZ1Ywa2kzd0poMmxhbEU3Z3plcjRHWVpsRQ?oc=5"
     },
     {
       "id": "56a81c394308",
       "date": "2026-12-22",
       "topic": "economia",
-      "headline": "Reservas de Venezuela caen y el crecimiento se desacelera",
-      "summary": "Pese a duplicarse los ingresos procedentes del petróleo, la economía nacional registró una reducción en sus reservas y creció a un menor ritmo en comparación con 2025.",
+      "headline": "Economía venezolana pierde reservas y modera su crecimiento frente a 2025",
+      "summary": "Pese a que los ingresos petroleros se duplicaron, la economía de Venezuela registró pérdida de reservas y un menor crecimiento en comparación con 2025.",
       "source": "Descifrado",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVVLOGNpVk9kaWNHN3NzTlN3UXdBemE2S0NHX1pmd29laHFjX2daUHlKOUpWQTFCV3NUNzdtQTlPU0VOWlp0VUx5alpSZEE1TWV1aVc0U2RPSXVKcnd2ekJJUHFISklaOHZfVTcyVXpTMWRaWm9NSHZjYndYVDdZQ2MyY0RkdTFmbmdGdDVzQVI4MkNuV1VVUG83Um1aZW9FOUNOYzNWZVEzTlZHbjl0N0l3RU4zWVk2Ti00WlN5NXhxSW5oM2Y5RDRVSzIwcXh4b2pfaDYzcnUyTWc?oc=5"
     },
     {
-      "id": "7e34325310fe",
-      "date": "2026-12-22",
+      "id": "3cfcd617a65b",
+      "date": "2026-12-23",
       "topic": "petroleo",
-      "headline": "SLB inicia proyecto energético de tres años junto a Shell en Monagas",
-      "summary": "La compañía de servicios petroleros SLB arrancó un programa de trabajo conjunto con Shell en el estado Monagas con una duración estimada de tres años.",
-      "source": "Finanzas Digital",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWVrSHdSQ1JlX1Ftd0xJYm1xSkpZUDJ2eEh6X3RaNXdmaGQ3eVIyYkdfbU5oZVI1REVLazhhVWJXRlJ0cEpIYUtWeThTRE1penBhaE4wVEFpWkNteVJLLXZaRnJwM0wtQ0R2SXVZcWg4SzJscWdiQnk1emxXSW92R3dSc25BUG1ZbFE0a0duWXFtT2E4TVlkN1dTZFQ?oc=5"
-    },
-    {
-      "id": "23c3b26a299c",
-      "date": "2026-12-22",
-      "topic": "petroleo",
-      "headline": "Producción petrolera oficial supera en 140.000 barriles datos de la AIE",
-      "summary": "Las cifras reportadas por las autoridades oficiales sobre la producción de crudo superan en 140.000 barriles los cálculos independientes formulados por la AIE.",
-      "source": "El Informador Venezuela",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQzBpcnk0OENrMmJBclhvXzdMTHdFZnMxZktjTEpxb3V4SmY0N1QybUh6U25sOWlSNDVxOHJGcU1JYXo2RXI0bGJUaklOUjVfWV84OUJFWXdBbjdIbHNoQTRaWkNvOUp3SHFvOV9UdHFjWkN4WjM2ZVZIREcyOTB5VGRYU3ItTkFrNUtBdjJ0eWJIQlIyaElwMmM3eHBWcGRXOEcyeDdKZ19iSkFCRFB4bWFqNnZ6MllIbzJJQXZwUUZqaEdRUlB3R0NQWW1UbnBFR0FxRld3?oc=5"
+      "headline": "Wilmer Ruperti vincula su detención con reclamo de US$ 610 millones a PDVSA",
+      "summary": "Wilmer Ruperti señaló que su detención responde a un intento por recuperar 610 millones de dólares de PDVSA.",
+      "source": "Criptotendencias",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Nb1VRU21Gb29EdXo2b0FQZ3lYeW9WWWt1dFlWc3ZSd2U4YnpBakRHb2cxREd6OFllSDBqeHNCSERoV19HTFhOVzNxckdDWlBnS0RRdnp0THV0MC1IUTFTNnVUbkN5cjJYMVJTd3RwRElIcmg4MGJySk1fdw?oc=5"
     }
   ]
 }
