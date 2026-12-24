@@ -1,59 +1,77 @@
 {
-  "updated": "2026-12-24T00:37:44+00:00",
+  "updated": "2026-12-24T17:24:15+00:00",
   "items": [
-    {
-      "id": "7814499f3504",
-      "date": "2026-12-23",
-      "topic": "dolar",
-      "headline": "Tipo de cambio oficial del BCV se ubica en 949,22 Bs/USD el 28 de diciembre",
-      "summary": "El BCV fijó la tasa oficial de cambio para el 28 de diciembre de 2026 en 949,2226 bolívares por dólar, lo que representa un aumento de 0,027 %.",
-      "source": "Finanzas Digital",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMkhXc2hjaEU4OTJGRjVhbFNzYkdQSVJNclBmVTRzOGZXb2dLbHdNZzFmc05CNFFGV2FMZEd2dk5mcjNQSkRJVXlDZllCd05YVjJtakRQekhUcWcyTm8yTXpKRG9hTGxVVUFLQkdQenlPejg?oc=5"
-    },
     {
       "id": "9047ea3b96d2",
       "date": "2026-12-23",
       "topic": "dolar",
-      "headline": "Oferta de divisas del BCV alcanza 19.879,70 millones de dólares hasta el 18Dic",
-      "summary": "Hasta el 18 de diciembre, la oferta de divisas reportada por el BCV totalizó 19.879,70 millones de dólares y acumuló un incremento de casi 175 %.",
+      "headline": "La oferta de divisas del BCV sube casi 175% hasta el 18 de diciembre",
+      "summary": "La oferta de divisas registrada por el BCV totalizó 19.879,70 millones de dólares hasta el 18 de diciembre, acumulando un incremento cercano al 175%.",
       "source": "Banca y Negocios",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaU5feTRuWWY2WlN6N19MMHBYUW4xbGVhcDdxMmdFYm94MTFmM0VlNHdvNm9aYmhDMGRycDk5OXNrZ0JBLWVDaTlnLVNYWEhFR2FiM2ZzNEJMX0dFeDY4VXBVU3MxLUU1TUdEcHlJOXNjZFloRmdaTnlwWXd2ejFfVktrWEtVZGdJUVVmc0tTUzNsWDZ3Z2N3aTdxLVBraGdHVlppdjFBbnI5M3d6UjhmRjQ2WXhIbXpJVElWdWdWQWw4QQ?oc=5"
     },
     {
-      "id": "28a589c154ae",
+      "id": "6b269c20cf0c",
+      "date": "2026-12-24",
+      "topic": "dolar",
+      "headline": "El dólar en Binance retrocede 7,1% y cotiza en 1.014 bolívares",
+      "summary": "La cotización del dólar en Binance cayó 7,1% en Venezuela y se ubicó en 1.014 bolívares.",
+      "source": "Criptotendencias",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1laXV6QUtWNzRnazduLTQwVXctaGhmT1VBS2NWdVpzS3lHMlYtTHpGMWhJZ1ZyOE51SUo0NG1qUDdMeVJicllNci1WRE5FQ2ZKLU5QbVFHZWZtYVE3YXZsVk4yMFZabUFZR21wQ2VpT0ZwS19r?oc=5"
+    },
+    {
+      "id": "7814499f3504",
       "date": "2026-12-23",
       "topic": "dolar",
-      "headline": "Cotización del dólar en Binance alcanza 1.085,9 Bs con brecha de 14,43 %",
-      "summary": "El dólar en Binance en Venezuela se ubicó en 1.085,9 bolívares, registrando una brecha de 14,43 %.",
-      "source": "Criptotendencias",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUhjNl81YWxSbTVIY2MxTjFGejZVQXFuSDkwa25YY2EyVEwyc2QxWUxCNVdqbGx3RDRoUG43RVNfZjJOam5FRzVoUnphRmo5aE1WclpUbGU5NUpCdGg0RVIxNlpDVEpRRWJXWC1RaTJGWTdtZ21VbGdsVW54dktwMjZCa1hxM1JlYU1meVY0c3VBWDhiOFE?oc=5"
+      "headline": "El dólar oficial del BCV avanza 0,027% para el 28 de diciembre",
+      "summary": "La tasa de cambio oficial del BCV para el 28 de diciembre de 2026 se situó en 949,2226 bolívares por dólar, lo que representa una variación de +0,027%.",
+      "source": "Finanzas Digital",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMkhXc2hjaEU4OTJGRjVhbFNzYkdQSVJNclBmVTRzOGZXb2dLbHdNZzFmc05CNFFGV2FMZEd2dk5mcjNQSkRJVXlDZllCd05YVjJtakRQekhUcWcyTm8yTXpKRG9hTGxVVUFLQkdQenlPejg?oc=5"
     },
     {
-      "id": "f500a8d17360",
+      "id": "462afd8ede5c",
+      "date": "2026-12-24",
+      "topic": "petroleo",
+      "headline": "Envíos petroleros de Venezuela a EE. UU. crecen 151% y retoman el segundo lugar",
+      "summary": "Las exportaciones de petróleo de Venezuela hacia Estados Unidos se dispararon 151%, con lo que el país recuperó el segundo puesto entre los proveedores.",
+      "source": "AlbertoNews",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1BSZnhfaGZPMXNJVi1UOXlMSmVnUDVCNEJuS1JtWmVaUVNTRm8ycEdOaGdXSmtTSTZFRXhoYURVUFFYYXBoR1pRblRlV1pycERMZWIzc0E5dDlCUW9yM05ianU1WkRIQzdQNUxnN3QwMjBSd0lzcW9mWFNmRkdlaE1ZeTl6c0swY0tWMHZ5SjBGNnItR2U5cEVpMUNKMjhrc3hVWnluOXI3Z2VpM1p6Mmp0YUdPelB4OVgwSmQtLS1mYVU?oc=5"
+    },
+    {
+      "id": "6b682e4df633",
       "date": "2026-12-23",
       "topic": "petroleo",
-      "headline": "Venezuela otorga licencia de gas a Shell y pacta contrato petrolero con Eneva",
-      "summary": "Venezuela concedió una licencia de gas a la empresa Shell y suscribió un acuerdo petrolero con la compañía brasileña Eneva.",
-      "source": "El Periódico de la Energía",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGhtN2F1QWtSMldhNENEektaUEZIaUVUbU43Y2hka3JhMnBIV2RkSHY3LTQwTzhfVjQwZlZxTWhrZ2ZDSFJidHpYQ0g5QlFrNEdaWl9iRk50dzVNSUpRS2dfRUJxMGZ5aERzUlRWYzhnTjlCSDJwd3RxZUE5MGRTUVlJQmVkWFh6ZmZFZzNnVDBqb1JKRHhTSEZJdGZnTjJCcHp3Y3FHQXpxMU5YTVhiREhwaVUtSDJreUlVUlgtMkUwcjVuX0RNcjlJSkJuSXc?oc=5"
-    },
-    {
-      "id": "56a81c394308",
-      "date": "2026-12-22",
-      "topic": "economia",
-      "headline": "Economía venezolana pierde reservas y modera su crecimiento frente a 2025",
-      "summary": "Pese a que los ingresos petroleros se duplicaron, la economía de Venezuela registró pérdida de reservas y un menor crecimiento en comparación con 2025.",
-      "source": "Descifrado",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVVLOGNpVk9kaWNHN3NzTlN3UXdBemE2S0NHX1pmd29laHFjX2daUHlKOUpWQTFCV3NUNzdtQTlPU0VOWlp0VUx5alpSZEE1TWV1aVc0U2RPSXVKcnd2ekJJUHFISklaOHZfVTcyVXpTMWRaWm9NSHZjYndYVDdZQ2MyY0RkdTFmbmdGdDVzQVI4MkNuV1VVUG83Um1aZW9FOUNOYzNWZVEzTlZHbjl0N0l3RU4zWVk2Ti00WlN5NXhxSW5oM2Y5RDRVSzIwcXh4b2pfaDYzcnUyTWc?oc=5"
+      "headline": "Venezuela y Rusia amplían su negocio de petróleo y gas en Galicia",
+      "summary": "En el mapa del petróleo y el gas en Galicia, Estados Unidos consolida su liderazgo mientras Venezuela y Rusia disparan su negocio.",
+      "source": "Economía Digital",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbzE1NzZYemVPaDFidllLZVl5N0U2a0N0TG4wUXN0eVZzOE5xZllhYVE4cW9td2pySFNJb0dsNGQ4QjFGQTQ0UzRzYlZzRWRra2pYcDN1R2FqSk9RNTJIZFk1SGJUd0lCVFBZQ0VucnNwX01KdXI5b0dsMTcycnpfSXFRbWhxNWdtSW9nczhsd2F2Yi1KVnJUeWFhOW9FWC1BdXQwTmZXaTN6SlJwMWJnTVoxMWNSRDFBUV95VHRuLUZUNHczdWxEV2l5aHFSZTNjMldtbC1fdWFZd9IB3wFBVV95cUxQTkx5OEJocGVUbDZtRzRUQ0lOWElOb3ZRUEYzcXFFWWZLNl91Q1lac05NMFNJV21JWHBfSk9TN20tbVNjSzh2SjZEX2xIVkJmamN3LVM0eW5fbkZHS3g5UkJmcHNiZDQxSWs1UF9EYUtlbG1FUjdNcEZvY3h3cnlqX3BZeWxLQ1hpWnpBQ0ZJX29Ddy1XN1VtekFDdlhCQ2JyVnhHM2hPWE55ZXlSd3JuZUhNSUUzdzNtMEw4bl91Vk12QXUzT3JkSGY0N0lBWExmZmNuMzNlSEVEemE5ZmY0?oc=5"
     },
     {
       "id": "3cfcd617a65b",
       "date": "2026-12-23",
       "topic": "petroleo",
-      "headline": "Wilmer Ruperti vincula su detención con reclamo de US$ 610 millones a PDVSA",
-      "summary": "Wilmer Ruperti señaló que su detención responde a un intento por recuperar 610 millones de dólares de PDVSA.",
+      "headline": "Wilmer Ruperti vincula su detención a reclamo de US$610 millones a PDVSA",
+      "summary": "Wilmer Ruperti atribuyó su detención a un intento por recuperar 610 millones de dólares de PDVSA.",
       "source": "Criptotendencias",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Nb1VRU21Gb29EdXo2b0FQZ3lYeW9WWWt1dFlWc3ZSd2U4YnpBakRHb2cxREd6OFllSDBqeHNCSERoV19HTFhOVzNxckdDWlBnS0RRdnp0THV0MC1IUTFTNnVUbkN5cjJYMVJTd3RwRElIcmg4MGJySk1fdw?oc=5"
+    },
+    {
+      "id": "79fc6540e483",
+      "date": "2026-12-24",
+      "topic": "petroleo",
+      "headline": "Dictan arresto domiciliario para Pedro Tellechea por caso Pdvsa-Cripto",
+      "summary": "Pedro Tellechea recibió arresto domiciliario en el marco del caso Pdvsa-Cripto.",
+      "source": "El Informador Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0VDRzNoSWtONVN0WkVHMTlsUkowd0s5d19SbkRDcV8xU0l5MEwzRkdsUVRVVnRFLUtLd1V5LXpRQTZ0bXdkbERkZ3V5UWxJWXc3QjVzWFdKaTNubF85aGtlcHJuMUZpT2xLR25qWWFzSmpjcHhxWHhvOEJkMEFWVzZLXzBGMWFLdTBTQ2RDbjFCVlZPb0ZqajBOclNCZEV1ODVqclBia2hrdXB2ekFrTVdSRWE?oc=5"
+    },
+    {
+      "id": "353b6b1511cc",
+      "date": "2026-12-24",
+      "topic": "petroleo",
+      "headline": "Trump marca distancia entre Cuba y Venezuela por falta de petróleo",
+      "summary": "En declaraciones a The Wall Street Journal, Trump explicó una diferencia entre Cuba y Venezuela al señalar que Cuba no tiene petróleo.",
+      "source": "AlbertoNews",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaEUyT092Wlo4WkFkbFpxSmJGN3hzS1o2VmJCbkpLeFNqRlJaYlYwdXBfTzllUHJ3cTd0QTF1bm8wcXhvQUlWc3hmalRSMWFVUEJxV2hPOWx5MlZQTDFYZFhocnVaSzRvRFpWRzdNdUs2TEthSHNUWk1HNkxIU1Z1ZFBScElEd19UWEZCaEtJc0V1QTlVZm5melZyVWZjZy1BUjk2ajdHbmoySUlQaXNUNzA4QWU5QXpXTmx3czJUYnZoYmF2d1c3N2ZhdzZvZTF1MFFXejNPUFI?oc=5"
     }
   ]
 }
