@@ -1,59 +1,50 @@
 {
-  "updated": "2026-12-25T00:31:47+00:00",
+  "updated": "2026-12-26T14:14:35+00:00",
   "items": [
     {
-      "id": "462afd8ede5c",
-      "date": "2026-12-24",
-      "topic": "petroleo",
-      "headline": "Venezuela vuelve al segundo puesto como suplidor de crudo a EE. UU.",
-      "summary": "Las exportaciones petroleras de Venezuela hacia Estados Unidos se dispararon un 151 %, permitiendo al país retomar el segundo lugar entre los proveedores del mercado estadounidense.",
-      "source": "AlbertoNews",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1BSZnhfaGZPMXNJVi1UOXlMSmVnUDVCNEJuS1JtWmVaUVNTRm8ycEdOaGdXSmtTSTZFRXhoYURVUFFYYXBoR1pRblRlV1pycERMZWIzc0E5dDlCUW9yM05ianU1WkRIQzdQNUxnN3QwMjBSd0lzcW9mWFNmRkdlaE1ZeTl6c0swY0tWMHZ5SjBGNnItR2U5cEVpMUNKMjhrc3hVWnluOXI3Z2VpM1p6Mmp0YUdPelB4OVgwSmQtLS1mYVU?oc=5"
-    },
-    {
-      "id": "726f823debb1",
-      "date": "2026-12-23",
+      "id": "318c64403fbb",
+      "date": "2026-12-26",
       "topic": "dolar",
-      "headline": "El tipo de cambio oficial del dólar roza los 950 bolívares",
-      "summary": "El Banco Central de Venezuela fijó la cotización oficial de la divisa estadounidense en 949,22 bolívares, mientras que el euro quedó establecido en 1.012,83 bolívares.",
-      "source": "AlbertoNews",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZHJ4dHF5bjh1V1RnUjQtVDA3U1RPaFk2dXp6R3lNclZBZkhyX2o0UEQ3LUhHRVlpZW13Z0JpZkQza2pqYzVMcmhyZEZOZkxvODFycmE4OHBEZzlUeGNXZC16dUFHNE0zb1hBQW8ycjg0SzhrSXlLeUpkMDMwUjUtaGtHR0pBaHRIRVM2THQxNVM5dGREdVZraGNrelZfTUQ5cE9sZ21LYzB1OTNaS0tZemJsQ2ZCVDQtT240M2xaT2E4U1piSW9PWUFiYS1WR19laldoUg?oc=5"
+      "headline": "El dólar en Binance se sitúa en 1119.6 bolívares en Venezuela",
+      "summary": "La tasa de cambio en Binance alcanzó los 1119.6 bolívares por dólar, marcando una brecha de 17.98% respecto a la referencia oficial.",
+      "source": "Criptotendencias",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmpaSFFBcFpCR2JJRnFKY0ZvWG8zdUYwMk1mODZ3ajNxVWd2V1VHY1dXUHZDc2RSUklfSGtldFllWFhfeXhjS1JxazhSZ2hUbjlhZUdEdS1Sakp2RkxncmR6N0VfRzVrQU95WG8xUGFhUVA1dmZXX09lS3ozYXF0UHAxZmpfNGFnYUdFemljUmJMYWVDcXc?oc=5"
     },
     {
-      "id": "79fc6540e483",
+      "id": "9b6cc35d5fe0",
+      "date": "2026-12-25",
+      "topic": "dolar",
+      "headline": "El BCV actualiza la tasa oficial del dólar para el 25 de diciembre",
+      "summary": "El BCV dio a conocer el precio oficial del dólar que estará vigente durante la jornada del viernes 25 de diciembre.",
+      "source": "La iguana TV",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CekFlZVZoR19fci1RTmoxTVJFRFo3NmNoVnI4Z2FuRF9JWTg5MGYxSWdBRFgzeXUtWjJ3a0RZOUJTYWVzV281YzBWOEJiWTVTVDNFSkJIbmE1dlBQOUZYSFZpbzg4ejJGLWJsMjNsMklzU0Z6?oc=5"
+    },
+    {
+      "id": "461eb269cbd3",
+      "date": "2026-12-25",
+      "topic": "petroleo",
+      "headline": "Julio César Gil defiende el valor del crudo venezolano",
+      "summary": "Julio César Gil llevó a cabo la defensa del precio del petróleo venezolano en tres continentes.",
+      "source": "Analitica.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaG9GYlhqQmliT0x0TU1YZElqTGN5a1NqUWk2YVBLOHdHMHZxQVVUZjY4T0R1cEJvalE2MG5yZXc2bmVaNmg5N1NIdVhsX1FxcWgwMHhKMGlKTFFRb1Bna2dKSmpZMUV4cmdOaWhTRi03cU1zX0ZIWkxWY216UnN1emxUQmVkRi1yeFAzdW82WTBXRzhaS0hYNWFqc3F6N1JwdG5YNEZoblltb3VkN3FQMHJfQQ?oc=5"
+    },
+    {
+      "id": "dd7b37a64e59",
       "date": "2026-12-24",
       "topic": "economia",
-      "headline": "Conceden arresto domiciliario a Pedro Tellechea por caso Pdvsa-Cripto",
-      "summary": "Pedro Tellechea recibió el beneficio de arresto domiciliario en relación con las investigaciones vinculadas al caso Pdvsa-Cripto.",
+      "headline": "Trump menciona ingresos por Venezuela y crudo en Irán en Navidad",
+      "summary": "En un mensaje navideño con un tono endurecido, Trump abordó el tema de los ingresos por Venezuela, el petróleo en Irán y distintos contactos.",
+      "source": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZGZoQmlRTFdBT2EteXNObUlmc2FQVDBHZnh5TFRVZnV5UlQ2WHRScUNKRkdaUHp6WVkzaEQ0X1dub3JaNTc3Vm1xUEFzMzI4QVVOV3dVb19LRTBTXzhpeGs1cDl1ckdoUFFIdldmOGg5eWNjTXFpWFFXaWJnVG1NeGYxaDRrODNGZU95Q29IaTByMWV6cVVhQW1jTm83T2Y4NGdxZWJSRUljOXJtcHN3eGktV2ctMmdvRTg1OHlNOERrV1RoLXpIdzBMMXkwd9IB4gFBVV95cUxOVV9VaXZKbXk2cFFfWE1WZDZOc0dIRVBWLWRKSzR0VFROYzJiOFVEcjBuNHZHVVd5U3RNb2pBNFpLLUF2M2hLOGdWREJlTTNfOVlTbzVLUWhOTTcxcWg5elBuNG93Y0xvelhiVWxOYXBEcmZzTHJDbWRULXFyUl92R29rSWhXUkN2dk5wTTlxaUg5cXNEN1VLOFNKeU9GTUE3QldrUHVISFUzWnpSbUViUmNPbDR5aEhoZHJlbFVtV1hEUmdhcUtnTzFwQ0doSkNYOWEwZ2dxRDE3Skh5YTFHMk9n?oc=5"
+    },
+    {
+      "id": "abcaced164f2",
+      "date": "2026-12-25",
+      "topic": "petroleo",
+      "headline": "Pedro Tellechea recibe casa por cárcel con grillete electrónico",
+      "summary": "El exministro de Petróleos y expresidente de PDVSA, Pedro Tellechea, se encuentra bajo medida de casa por cárcel con grillete electrónico.",
       "source": "El Informador Venezuela",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0VDRzNoSWtONVN0WkVHMTlsUkowd0s5d19SbkRDcV8xU0l5MEwzRkdsUVRVVnRFLUtLd1V5LXpRQTZ0bXdkbERkZ3V5UWxJWXc3QjVzWFdKaTNubF85aGtlcHJuMUZpT2xLR25qWWFzSmpjcHhxWHhvOEJkMEFWVzZLXzBGMWFLdTBTQ2RDbjFCVlZPb0ZqajBOclNCZEV1ODVqclBia2hrdXB2ekFrTVdSRWE?oc=5"
-    },
-    {
-      "id": "3cfcd617a65b",
-      "date": "2026-12-23",
-      "topic": "petroleo",
-      "headline": "Wilmer Ruperti atribuye su detención a reclamación de dinero a PDVSA",
-      "summary": "El empresario Wilmer Ruperti afirmó que su arresto responde a un intento por recuperar 610 millones de dólares pertenecientes a la estatal PDVSA.",
-      "source": "Criptotendencias",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Nb1VRU21Gb29EdXo2b0FQZ3lYeW9WWWt1dFlWc3ZSd2U4YnpBakRHb2cxREd6OFllSDBqeHNCSERoV19HTFhOVzNxckdDWlBnS0RRdnp0THV0MC1IUTFTNnVUbkN5cjJYMVJTd3RwRElIcmg4MGJySk1fdw?oc=5"
-    },
-    {
-      "id": "6b682e4df633",
-      "date": "2026-12-23",
-      "topic": "petroleo",
-      "headline": "Rusia y Venezuela incrementan sus envíos de hidrocarburos a Galicia",
-      "summary": "A pesar de que Estados Unidos lidera el suministro de petróleo y gas en Galicia, las operaciones comerciales con Venezuela y Rusia mostraron una fuerte expansión.",
-      "source": "Economía Digital",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbzE1NzZYemVPaDFidllLZVl5N0U2a0N0TG4wUXN0eVZzOE5xZllhYVE4cW9td2pySFNJb0dsNGQ4QjFGQTQ0UzRzYlZzRWRra2pYcDN1R2FqSk9RNTJIZFk1SGJUd0lCVFBZQ0VucnNwX01KdXI5b0dsMTcycnpfSXFRbWhxNWdtSW9nczhsd2F2Yi1KVnJUeWFhOW9FWC1BdXQwTmZXaTN6SlJwMWJnTVoxMWNSRDFBUV95VHRuLUZUNHczdWxEV2l5aHFSZTNjMldtbC1fdWFZd9IB3wFBVV95cUxQTkx5OEJocGVUbDZtRzRUQ0lOWElOb3ZRUEYzcXFFWWZLNl91Q1lac05NMFNJV21JWHBfSk9TN20tbVNjSzh2SjZEX2xIVkJmamN3LVM0eW5fbkZHS3g5UkJmcHNiZDQxSWs1UF9EYUtlbG1FUjdNcEZvY3h3cnlqX3BZeWxLQ1hpWnpBQ0ZJX29Ddy1XN1VtekFDdlhCQ2JyVnhHM2hPWE55ZXlSd3JuZUhNSUUzdzNtMEw4bl91Vk12QXUzT3JkSGY0N0lBWExmZmNuMzNlSEVEemE5ZmY0?oc=5"
-    },
-    {
-      "id": "353b6b1511cc",
-      "date": "2026-12-24",
-      "topic": "petroleo",
-      "headline": "Trump destaca diferencia petrolera entre Venezuela y Cuba",
-      "summary": "En declaraciones a The Wall Street Journal, Donald Trump afirmó que Cuba no posee petróleo, marcando un contraste directo con la situación de Venezuela.",
-      "source": "AlbertoNews",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaEUyT092Wlo4WkFkbFpxSmJGN3hzS1o2VmJCbkpLeFNqRlJaYlYwdXBfTzllUHJ3cTd0QTF1bm8wcXhvQUlWc3hmalRSMWFVUEJxV2hPOWx5MlZQTDFYZFhocnVaSzRvRFpWRzdNdUs2TEthSHNUWk1HNkxIU1Z1ZFBScElEd19UWEZCaEtJc0V1QTlVZm5melZyVWZjZy1BUjk2ajdHbmoySUlQaXNUNzA4QWU5QXpXTmx3czJUYnZoYmF2d1c3N2ZhdzZvZTF1MFFXejNPUFI?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUEZURF9jbVhXS3hkVmxWRkQwRzdqd0lTYjd2S21oVER2TEVSOVNBdHVfYnhuakRqSUxweC1rQlJTXzBNMHBBSncyYWxvV2ZOT19VQ1FvQmw3OTRmNUd2NHdyT3djMDlCLUVZa2hNbTN3X2pmemtBY3lVNkxEajdHYktYcDRaMGpUQmRpbnRKT0Zra1pzanJIT0pxUlcyZHdUcjlQWl91dXFyekdlaW8xbG14M0pVY18wMGJXTHpSY1FUd0pydDJQWnB6YzNMYWZ2dXNTS0p5ZUZ5cElsMXlRck9vZTJqdHd0NXBNb1g3V0VWQ1B6TjNV?oc=5"
     }
   ]
 }
