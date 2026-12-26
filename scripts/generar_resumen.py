@@ -269,7 +269,7 @@ def main():
             break
         except urllib.error.HTTPError as e:
             log(f"{model}: error {e.code} ({e.read()[:200]!r}); pruebo otro")
-        except (KeyError, IndexError, ValueError) as e:
+        except (KeyError, IndexError, ValueError, OSError) as e:  # OSError incluye tiempo agotado
             log(f"{model}: respuesta no válida ({e}); pruebo otro")
     if answer is None:
         log("Ningún modelo de Gemini respondió; no se actualiza digest.json")
