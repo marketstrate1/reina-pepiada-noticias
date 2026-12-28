@@ -1,41 +1,59 @@
 {
-  "updated": "2026-12-27T17:03:38+00:00",
+  "updated": "2026-12-28T00:07:23+00:00",
   "items": [
     {
       "id": "7814499f3504",
       "date": "2026-12-27",
       "topic": "dolar",
-      "headline": "El dólar BCV alcanza 949,2226 Bs/USD para el 28 de diciembre",
-      "summary": "La tasa de cambio del BCV para el 28 de diciembre de 2026 se fijó en 949,2226 bolívares por dólar, lo que representa un alza de 0,027%.",
+      "headline": "El BCV fija el tipo de cambio en 949,2226 bolívares por dólar",
+      "summary": "Para el 28 de diciembre de 2026, la tasa oficial del Banco Central de Venezuela se ubica en 949,2226 bolívares por dólar, lo que representa una variación de +0,027%.",
       "source": "Finanzas Digital",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMkhXc2hjaEU4OTJGRjVhbFNzYkdQSVJNclBmVTRzOGZXb2dLbHdNZzFmc05CNFFGV2FMZEd2dk5mcjNQSkRJVXlDZllCd05YVjJtakRQekhUcWcyTm8yTXpKRG9hTGxVVUFLQkdQenlPejg?oc=5"
     },
     {
-      "id": "163e18bf3829",
+      "id": "676b250e7135",
       "date": "2026-12-27",
-      "topic": "economia",
-      "headline": "Proyecciones sobre el desempeño económico de Venezuela en 2027",
-      "summary": "El medio plantea las estimaciones sobre cuánto podría crecer la economía de Venezuela en 2027.",
-      "source": "Finanzas Digital",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXB1d1YwREswazFfdUtlMHdNWVg5RUR3blFrcnNxenQ3ejRueVdSS2k4dHpvS0lsTHlhSVdRZy1kX0haSTl1b0F3c1JBWC1KY2xXaGtnTUpHd1RSVGFCV1IyNEZNVHJ5a0VyZXVyRDZsMDVMd0FId292aEJ4aTI1d0FQR2F2aXloNUE?oc=5"
+      "topic": "dolar",
+      "headline": "Dólar en Binance cotiza en 1.117,7 bolívares y marca brecha de 17,78%",
+      "summary": "La cotización del dólar en la plataforma Binance alcanza los 1117,7 bolívares, manteniendo una diferencia de 17,78% frente a la tasa oficial publicada por el BCV.",
+      "source": "Criptotendencias",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkdTal8wd05MZkpJR1VJQ21VMzFIeDgxV2tXLVhfcm4tUGs5Q0hQNTJsT0FWT1ZnaFB5ZDlSWFhobFlsSlR0Qzh0enV3WG9aTkNGUm5HeHI1Z2tXb2R2eTNHMW1kWTJtOWt2bXlLRVdaNDNYbEx4ZkVZbG5MSGdFX1lXTzMzUEltZzltSFlkelJXZ2NET1E?oc=5"
+    },
+    {
+      "id": "f7c2bbb20b5f",
+      "date": "2026-12-27",
+      "topic": "petroleo",
+      "headline": "Morgan Stanley estima superávit petrolero de 2,8 millones de barriles para 2027",
+      "summary": "Según proyecciones de Morgan Stanley, el mercado petrolero registrará un excedente de 2,8 millones de barriles en 2027, escenario que incluye el aporte de Venezuela.",
+      "source": "Descifrado",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPalFsM0Q3QTBKYjZ5Zl94ay1hUjZaZzBiRTN4cFJweXdRVFlENlU4d1p1TGxGb1pNV2g2OV9GcUc1ZzR3YVA2aVRmZGg1MGxhYzVYdVZwZFI5NzRQZHkwTlBqSkx0WjdfWmVGUVg2UW0xVm1QQ043Q29kX2RIU0dRXzlBVHFJZnJ2d1FJSTFPMUZ4YzBSUW9oTDN5d0dMSFRZNmtqQVVoblB2ZnA4UlBxTzlFZ3dJVGplSDEwT2xKNW1fdS1ER1ZNWHRmOWtlRElsMFg4OWxtVm0?oc=5"
     },
     {
       "id": "0260f12553e0",
       "date": "2026-12-26",
       "topic": "petroleo",
-      "headline": "Congreso de EE. UU. estudia cortar flujo petrolero al interinato de Rodríguez",
-      "summary": "El Congreso de Estados Unidos planea cerrar el grifo petrolero al interinato de Delcy Rodríguez.",
+      "headline": "Congreso de EE. UU. planea cortar vía petrolera al interinato de Delcy Rodríguez",
+      "summary": "El Congreso de EE. UU. evalúa medidas para cerrar el grifo petrolero al interinato de Delcy Rodríguez.",
       "source": "Diario Versión Final",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONC1nVThYbVlsY1VZR0VJd2JZMTEtcG9mNmhWZkNMdzQ5LVpfOGFzNzNaY3dKTWctZkRFVzl0ZUlQTkI2d3ExTmlaTHFnWkk2aW11dmxkVVNMYVJBNkRBcHhRUEpUMkt3akFaTHpWeU9ZWTlNWnQzdlpORG9RMDgxT1dCQk9JNE0wbVNtV09JdVVEU1psc3JlTXJNalpVLVpPSnI4WUd4NHowQ1NUaFgtYVFwZmdWaDNkWmxfb0VnU1JGVzRmWUNMSng3SQ?oc=5"
     },
     {
-      "id": "318c64403fbb",
+      "id": "163e18bf3829",
+      "date": "2026-12-27",
+      "topic": "economia",
+      "headline": "Perspectivas sobre el crecimiento económico de Venezuela para 2027",
+      "summary": "Un análisis aborda las proyecciones sobre cuánto podría crecer la economía de Venezuela durante el año 2027.",
+      "source": "Finanzas Digital",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXB1d1YwREswazFfdUtlMHdNWVg5RUR3blFrcnNxenQ3ejRueVdSS2k4dHpvS0lsTHlhSVdRZy1kX0haSTl1b0F3c1JBWC1KY2xXaGtnTUpHd1RSVGFCV1IyNEZNVHJ5a0VyZXVyRDZsMDVMd0FId292aEJ4aTI1d0FQR2F2aXloNUE?oc=5"
+    },
+    {
+      "id": "4d39e7300137",
       "date": "2026-12-26",
-      "topic": "dolar",
-      "headline": "Dólar en Binance llega a 1119,6 bolívares con una brecha de 17,98%",
-      "summary": "La cotización del dólar en Binance en Venezuela se ubicó en 1119,6 bolívares, registrando una brecha de 17,98%.",
-      "source": "Criptotendencias",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmpaSFFBcFpCR2JJRnFKY0ZvWG8zdUYwMk1mODZ3ajNxVWd2V1VHY1dXUHZDc2RSUklfSGtldFllWFhfeXhjS1JxazhSZ2hUbjlhZUdEdS1Sakp2RkxncmR6N0VfRzVrQU95WG8xUGFhUVA1dmZXX09lS3ozYXF0UHAxZmpfNGFnYUdFemljUmJMYWVDcXc?oc=5"
+      "topic": "petroleo",
+      "headline": "Conceden arresto domiciliario al exministro de Petróleo Pedro Tellechea",
+      "summary": "El exministro de Petróleo, Pedro Tellechea, recibió la medida de arresto domiciliario según información reportada el 26 de diciembre.",
+      "source": "El Impulso",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnhsVGc5RFRiLWl4UEhHY3UyVEhZcXFtMHhCUEhNZjZ6TkpQWFliOHFjQ2dTS2dBbV9mZ0w2NTR0cmI5UWoteDRGNTQwS1hYWjE4a0VuM1N5U0hramVBTEFIRDVmb3hpZWJtWjd0LTdPQlJvVHFiTTR0VjBwdkZBbGNYYmh1ZlNyck5ab1R4eEdBUnpCYVRtRHEzZENqSm9FM21aVWtkbWZXUGRVNExkcDAyZG4?oc=5"
     }
   ]
 }
