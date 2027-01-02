@@ -1,77 +1,77 @@
 {
-  "updated": "2027-01-01T18:24:24+00:00",
+  "updated": "2027-01-02T01:27:01+00:00",
   "items": [
     {
-      "id": "b0ef7762d28e",
-      "date": "2026-12-31",
-      "topic": "dolar",
-      "headline": "Tipo de cambio oficial cierra 2026 sobre Bs. 950 y el euro rebasa los Bs. 1.009",
-      "summary": "El Banco Central de Venezuela cerró 2026 con el dólar en Bs. 950,77, mientras que la cotización del euro superó los 1.009 bolívares.",
-      "source": "El Nacional",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTVwVHNQS2JNRk8zejRzWHBRbEJTSmprbV9uUlB3Z0s1R1E4SGQ0aW9QU2JBdjJOV3dOdGVjVjJoU2prWDNwUHlXbWtzS2ZXSDg2Yy03bWFGMHEtZEZEclZCQWVBYTA2UWR4NTdmWjM2aVFjR2trSkRSYXVZTDBrMVNHaU4xelRMVm9kSzFsa1lGOS1HdFY4TmswOFRFWk4wd1JKWFZfekxKSkRy?oc=5"
+      "id": "3e42c15510ee",
+      "date": "2027-01-01",
+      "topic": "economia",
+      "headline": "Entra en vigencia la nueva unidad tributaria y modifica el cálculo fiscal",
+      "summary": "La nueva unidad tributaria ya entró en vigencia en Venezuela y generará cambios en la forma en que se calculan los impuestos en el país.",
+      "source": "LaPatilla.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3pQS1RjVmdydGVMVWIxY3YzNnVOdVhxMjVzRDhDX25WdjVXdEtGbFQ1LUR4QkhZOVZLOXVHMnpQSGdZU1lIT0d6OUpJS0RvVk13WGJrOEVraGlDR0l1Q1phRWVERUJoZThVQlZ4YkhuaG43TFFPS09BVHNQYzN2VDJLdDg2TERSLXFGME9CMlprUmdTR2IwMGkzTE1hZ3FlbEthNXIyWWlWdzZsZ1RQdDkxV2tsMXhRUFBqWGxGN2dKRlE?oc=5"
     },
     {
       "id": "7357dcbe52d0",
       "date": "2027-01-01",
       "topic": "dolar",
-      "headline": "Cotización en Binance se ubica en Bs. 1.121 y marca brecha de 17,92%",
-      "summary": "El precio del dólar en la plataforma Binance alcanzó hoy los 1.121 bolívares, registrando una brecha de 17,92%.",
+      "headline": "Dólar en Binance alcanza los 1.121 bolívares con una brecha del 17,92 %",
+      "summary": "La cotización del dólar en Binance se ubicó hoy en 1.121 bolívares, lo que representa una brecha de 17,92 %.",
       "source": "Criptotendencias",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1hXRnpLVjlSLWZpbmR6YVlvRmtySXYyVnZyQjg1eF9WVHFaRFdPWHZCckpJaEdCWDVJUjIzUEhIeW43eW1Qb3c5cDJ6S29CbXdKWVFfV0ZHMkR2UmIxd3E0YWdDRGNQWXNsREZTOXhOS09NaWlGeFZxdmVla3FWdHZPMEh4c1hEWXlyYjJJOG4?oc=5"
-    },
-    {
-      "id": "ff897d05e288",
-      "date": "2026-12-31",
-      "topic": "economia",
-      "headline": "Devaluación e inflación de 41% en divisas marcan el balance rumbo a 2027",
-      "summary": "Con el dólar en Bs. 950 y una inflación en divisas de 41%, el primer año de gestión de Delcy Rodríguez refleja el saldo de la devaluación hacia 2027.",
-      "source": "Descifrado",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZFdJbWFacmx5MTRaM3NPVHNKYzRWMkxDZGtTVmYxWW5aaUZmR1E4cWQzcWhlZ2p0MlZtV2lZLTVMaUtCeTUzYldfYzg3UG9Cc1NaVG1NMjVYdDFIQkN5V3NjaWtMLTNZV1BmVGZYcDhWM2lvbGJrRlh3VXhWUzh3aWlIVF8tNXNpVFdOMnZQUkNJVk9ucWlwd2NTOU1TSWpUSk5aRHZXNzBOSTBSTHk5a2dZQUVMRzd2NkVQVTJlT19Ud3hJQ1NzXzFPdm11M0lhT3dpdUVaMUZFYW41R3NPMDhTdGdWUEdzNjgyN0lqQUs3ZXoxT2c?oc=5"
-    },
-    {
-      "id": "55d4564edf39",
-      "date": "2027-01-01",
-      "topic": "economia",
-      "headline": "Tarifa del transporte urbano se fija en Bs. 265 desde el 1 de enero",
-      "summary": "A partir de este 1 de enero entra en vigencia el monto del pasaje urbano en 265 bolívares.",
-      "source": "Radio America",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekJ0UlJ6M2JqOTlsbTd0SmJFWndLNXVGMWxvYnBvRGJtSVc5Nk5MYWlQbjdURU1pU1FieWoxajZCcGhBcWY3ZmNoMFVQTVEtbzFiMTYwRV80X2xGMXhWNTJ1Z0s3eVVHaGpYNzUzLUhQZVJ3R0F6MExKNUFaVlRpaVV5OWc?oc=5"
-    },
-    {
-      "id": "2b32c7f45118",
-      "date": "2026-12-31",
-      "topic": "petroleo",
-      "headline": "Disminuyen los envíos de crudo venezolano hacia Estados Unidos",
-      "summary": "Las exportaciones petroleras de Venezuela con destino a Estados Unidos registraron una caída.",
-      "source": "Diario Primicia",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEp2NEhJbjcwMkRFN2ItRURNbTMzTS1YdC1EU185ZVdsSFJxaDA3aDZqNjlRN09PdmZuN2JXOUVxZ2ZELTdTRWlWbWtTVlBIRmc2NWlWblpmdDdqSnQtVmNTM3dyaWY0OVlhY3lPdUFGSEhZczJBUThaZVptUkJhTWNiSHduSnJKRkNyX1dGSQ?oc=5"
-    },
-    {
-      "id": "f55616085532",
-      "date": "2026-12-31",
-      "topic": "petroleo",
-      "headline": "Sector petrolero supera 1,3 millones de barriles y suma más de 100 acuerdos",
-      "summary": "Venezuela cierra el año 2026 con más de 100 acuerdos alcanzados y el petróleo por encima de los 1,3 millones de barriles.",
-      "source": "Globovisión",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnJQX0NPVGxrSE04WUVYRW1wY0FzOHRGS2lyMVlUODFXb1VjajdLRmZuZjBkZTRrc0VhQlVaLWI0enk1LXdwejRiaTNKOXJ5N1ZZUW9XQkhTTXdiOHBtRU1uZXRjaXhDNnBRUTd3aTZ5RE13WGJVQmhnSEtSY2xxQlJuNzFJTXBqWGt3eEJmSEgxRnNiQXVJc1UwS21fVVlXRHRRTU9JZll2clJORkN2MDJRQmhvYjhsajFxZlFYU1AxWk5icG1qOFltTnQyNU85UGc?oc=5"
-    },
-    {
-      "id": "29f7ad1ffeb2",
-      "date": "2026-12-31",
-      "topic": "petroleo",
-      "headline": "Inversionista asiático apunta a yacimiento petrolífero de US$ 7.500 millones",
-      "summary": "El hombre más rico de Asia apuesta por desarrollar un yacimiento petrolífero en Venezuela de 7.500 millones de dólares.",
-      "source": "El Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMUtRekNRREpfUEl1dEJ2TDltTml0TV9Bak53RVZWQUFLTi1nMzVMRVRFREstQVZMLXZ2TTFITkNHcGpjMzN2ZTZfX0EzeFNLNG42OElLZl8wUzhLVFF5ZHIzMTJvMlc4UjVSSTM0aW1wVkpPUzdLT01feFItRW02Sy1JRlpFbmJCZVhSMXgzcW41SV9EMTk4VFRNcXdxQ2ZoOGR3QVlYdGl5ZTQyY0ZXVm1IOC1MUERTRTRxaXRZdHV2VnY0ZFJrOTIxS0pmcVMyU0FaUHoxRm5PUERFNHAtV3cxY0JqNUZWVDJOcndR?oc=5"
     },
     {
       "id": "8950283f30a1",
       "date": "2027-01-01",
       "topic": "petroleo",
-      "headline": "Producción petrolera bajo control de EE. UU. e ingresos para Delcy Rodríguez",
-      "summary": "En la era post-Maduro, Estados Unidos mantiene el control sobre la producción petrolera venezolana mientras se evalúa cuánto dinero deja al gobierno de Delcy Rodríguez.",
+      "headline": "Control de EE. UU. sobre el crudo venezolano e ingresos al Ejecutivo",
+      "summary": "Estados Unidos mantiene el control sobre la producción de petróleo en Venezuela en la era post-Maduro, definiendo cuánto dinero deja al gobierno de Delcy Rodríguez.",
       "source": "20 Minutos",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdWg1djVjNExQQTM1VFBQQU5qdW9CYS05Skd6eEg3OFlucFhzNHZhNmszQ0w4RWoxcUpWRmg5UTRyRWV3c3NFMnNyMnpydnBJbEoxNlZCTlB3MWZxU0lOT3p2RVhQZEh0WmtEb0lGVTU2MDhuWkJvRnFzTDF4WDdQZmpOQjJUME0zdlBmYXhGMi0zVjFSempqOXg1OER6MW1vYy1KMi1raXU3dk9nSGtvYXMya3FvU0trZFR6US1FZG9wQm1CTXl6OG11N3l4bTJSZnVCQmdjZkJzZkNyTjByOHBIaVR5T2NYNmFNcWI2SXdUTmZnaFExWUhR0gH_AUFVX3lxTE9ZcC1XamdWN28xNDhiVnNtWF84LVNPZGtXN0hXMEptXzd4R0QxbGVEX2JjQVdWaDNHU0ktdWF0ZURBNi1yVHgta3RoVWJDMnF1S0o1N0VWVVluQVBqWDFIWFd5Yno4ZzdhN3ZKeWp5WHJqZ3ZZQXV5MzkzaWFVX3lpV05RYlFpSzRqZmlENEhBRHk0cFBHdjVfSTNhZlZoZzdlN013OWQ1empMd1poS1FaaG0tWXJhSEtDS1ZvZFRqX3hzWEo5Qi1wQUYwS1gydllMalk1eFlKYmsxS2pIa3YxRG1DRXhtUzJIQW55Qkc0RkxxeURJb2l0Y21ZSC1Obw?oc=5"
+    },
+    {
+      "id": "2b32c7f45118",
+      "date": "2026-12-31",
+      "topic": "petroleo",
+      "headline": "Disminuyen los envíos de petróleo desde Venezuela hacia Estados Unidos",
+      "summary": "Las exportaciones petroleras de Venezuela con destino a Estados Unidos registraron una caída.",
+      "source": "Diario Primicia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEp2NEhJbjcwMkRFN2ItRURNbTMzTS1YdC1EU185ZVdsSFJxaDA3aDZqNjlRN09PdmZuN2JXOUVxZ2ZELTdTRWlWbWtTVlBIRmc2NWlWblpmdDdqSnQtVmNTM3dyaWY0OVlhY3lPdUFGSEhZczJBUThaZVptUkJhTWNiSHduSnJKRkNyX1dGSQ?oc=5"
+    },
+    {
+      "id": "ff897d05e288",
+      "date": "2026-12-31",
+      "topic": "economia",
+      "headline": "Devaluación a Bs. 950 e inflación en divisas del 41 % marcan el rumbo a 2027",
+      "summary": "El balance del primer año de Delcy Rodríguez arroja un dólar en 950 bolívares y una inflación en divisas de 41 % como saldo de la devaluación de cara a 2027.",
+      "source": "Descifrado",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZFdJbWFacmx5MTRaM3NPVHNKYzRWMkxDZGtTVmYxWW5aaUZmR1E4cWQzcWhlZ2p0MlZtV2lZLTVMaUtCeTUzYldfYzg3UG9Cc1NaVG1NMjVYdDFIQkN5V3NjaWtMLTNZV1BmVGZYcDhWM2lvbGJrRlh3VXhWUzh3aWlIVF8tNXNpVFdOMnZQUkNJVk9ucWlwd2NTOU1TSWpUSk5aRHZXNzBOSTBSTHk5a2dZQUVMRzd2NkVQVTJlT19Ud3hJQ1NzXzFPdm11M0lhT3dpdUVaMUZFYW41R3NPMDhTdGdWUEdzNjgyN0lqQUs3ZXoxT2c?oc=5"
+    },
+    {
+      "id": "b0ef7762d28e",
+      "date": "2026-12-31",
+      "topic": "dolar",
+      "headline": "Divisas oficiales cierran 2026 con dólar en Bs. 950,77 y euro sobre Bs. 1.009",
+      "summary": "Al cierre de 2026, la tasa del dólar BCV se ubicó en 950,77 bolívares, mientras que el euro superó los 1.009 bolívares.",
+      "source": "El Nacional",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTVwVHNQS2JNRk8zejRzWHBRbEJTSmprbV9uUlB3Z0s1R1E4SGQ0aW9QU2JBdjJOV3dOdGVjVjJoU2prWDNwUHlXbWtzS2ZXSDg2Yy03bWFGMHEtZEZEclZCQWVBYTA2UWR4NTdmWjM2aVFjR2trSkRSYXVZTDBrMVNHaU4xelRMVm9kSzFsa1lGOS1HdFY4TmswOFRFWk4wd1JKWFZfekxKSkRy?oc=5"
+    },
+    {
+      "id": "29f7ad1ffeb2",
+      "date": "2026-12-31",
+      "topic": "petroleo",
+      "headline": "Magnate asiático proyecta yacimiento petrolero de USD 7.500 millones en el país",
+      "summary": "El hombre más rico de Asia apuesta por desarrollar un yacimiento petrolífero en Venezuela de 7.500 millones de dólares.",
+      "source": "El Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMUtRekNRREpfUEl1dEJ2TDltTml0TV9Bak53RVZWQUFLTi1nMzVMRVRFREstQVZMLXZ2TTFITkNHcGpjMzN2ZTZfX0EzeFNLNG42OElLZl8wUzhLVFF5ZHIzMTJvMlc4UjVSSTM0aW1wVkpPUzdLT01feFItRW02Sy1JRlpFbmJCZVhSMXgzcW41SV9EMTk4VFRNcXdxQ2ZoOGR3QVlYdGl5ZTQyY0ZXVm1IOC1MUERTRTRxaXRZdHV2VnY0ZFJrOTIxS0pmcVMyU0FaUHoxRm5PUERFNHAtV3cxY0JqNUZWVDJOcndR?oc=5"
+    },
+    {
+      "id": "f55616085532",
+      "date": "2026-12-31",
+      "topic": "petroleo",
+      "headline": "Sector petrolero supera 1,3 millones de barriles al cierre de 2026",
+      "summary": "Venezuela finaliza 2026 con más de 100 acuerdos alcanzados y el petróleo por encima de los 1,3 millones de barriles.",
+      "source": "Globovisión",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnJQX0NPVGxrSE04WUVYRW1wY0FzOHRGS2lyMVlUODFXb1VjajdLRmZuZjBkZTRrc0VhQlVaLWI0enk1LXdwejRiaTNKOXJ5N1ZZUW9XQkhTTXdiOHBtRU1uZXRjaXhDNnBRUTd3aTZ5RE13WGJVQmhnSEtSY2xxQlJuNzFJTXBqWGt3eEJmSEgxRnNiQXVJc1UwS21fVVlXRHRRTU9JZll2clJORkN2MDJRQmhvYjhsajFxZlFYU1AxWk5icG1qOFltTnQyNU85UGc?oc=5"
     }
   ]
 }
